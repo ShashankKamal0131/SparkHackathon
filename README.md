@@ -1,4 +1,4 @@
-# CivicNeural Austin 🏗️
+# χρ: Austin's AI-Powered Permit Schema 🏗️
 
 **AI-Powered Urban Intelligence Platform for Construction Permit Analysis**
 
